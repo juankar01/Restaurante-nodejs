@@ -1,0 +1,21 @@
+{
+  "name": "restaurante-poo",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juankar01/Restaurante-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/juankar01/Restaurante-node/issues"
+  },
+  "homepage": "https://github.com/juankar01/Restaurante-node#readme"
+}
